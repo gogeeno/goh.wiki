@@ -10,5 +10,12 @@
 
 🔗 [Read More](https://debetyouthcenter.com)  
 
+### 🎨 Youth Creative Camps  
+A space where young people explore art, design, and creativity.  
+✔️ Hosted 3 camps in the past year  
+✔️ 50+ participants  
+✔️ Focus on self-expression & innovation  
+
+
 
 
