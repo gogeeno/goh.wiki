@@ -4,7 +4,7 @@
 🌍 *Dedicated to youth empowerment, leadership, and positive change.*  
 💡 *Co-founder & CEO of Debet Youth Center.*  
 
-![Profile Picture](https://yourimageurl.com/profile.png)  
+![Profile Picture](file:///Users/nerseskhachatrian/Downloads/IMG_7295.JPG)  
 
 🔗 **Quick Links:**  
 📌 [📊 My Work & Projects](wiki/My-Work-and-Projects)  
